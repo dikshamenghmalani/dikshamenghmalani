@@ -4,10 +4,10 @@
 
 <p align="center">
   <a href="https://dikshamenghmalani.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Website-blue?style=for-the-badge&logo=google-chrome" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-blue?style=for-the-badge&logo=google-chrome" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/dikshamenghmalani" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
 </p>
 

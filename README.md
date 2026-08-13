@@ -18,10 +18,11 @@
 
 ### 🛠️ Tech Stack & Tools
 
-- **Languages:** Python, Go, C++, SQL
-- **Data & Streaming:** Apache Spark, Apache Kafka, Redis
-- **AI & MLOps:** PyTorch, FastAPI, Docker, CrewAI
-- **Systems:** Distributed Storage, Cap'n Proto RPC, Linux
+- Programming: Python, Go, SQL, C++, Bash, TypeScript, JavaScript
+- Software & Infrastructure: Git, Docker, Kubernetes, CI/CD, Linux, AWS, GCP
+- Machine Learning: PyTorch, TensorFlow, LangChain, LangGraph, scikit-learn, Weights & Biases, MLflow, Jax
+- Data Systems: Spark, Kafka, Hadoop, Redshift, Azure Data Explorer
+- Frontend: React, WebSockets
 
 ---
 
